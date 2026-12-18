@@ -1,0 +1,30 @@
+{
+  "brain": "demo",
+  "owner": "A made-up researcher, for this public copy only",
+  "visibility": "public",
+  "summary": "A synthetic example brain. Everything under lab-brain/brains/demo/ and lab-brain/items/demo/ is invented to show the shape of a manifest, a policy and contributed items. It describes no real person, experiment or result.",
+  "domains": ["an invented assay of worm movement with age"],
+  "kinds": [
+    {
+      "name": "claim",
+      "description": "A subject-relation-object statement with qualifiers, a status and evidence rows.",
+      "count": 2,
+      "id_pattern": "DEMO-C\\d{3}",
+      "example_id": "DEMO-C001",
+      "native_format": "markdown file with YAML front matter",
+      "default_visibility": "lab"
+    },
+    {
+      "name": "protocol",
+      "description": "A written method, versioned.",
+      "count": 1,
+      "id_pattern": "DEMO-P\\d{3}",
+      "example_id": "DEMO-P001",
+      "native_format": "markdown",
+      "default_visibility": "lab"
+    }
+  ],
+  "vocabularies": ["NCBITaxon", "UBERON", "demo: (local terms, defined in each item's labels)"],
+  "not_offered": ["raw data", "personal notes", "anything labelled private"],
+  "update_cadence": "never: this brain is a fixed example"
+}

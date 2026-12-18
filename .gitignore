@@ -1,0 +1,16 @@
+# Claude Code session worktrees. A stray `git add -A` would otherwise stage a
+# live worktree as an embedded repository that no clone can fetch.
+.claude/worktrees/
+.claude/settings.local.json
+
+# Python
+__pycache__/
+.venv/
+*.egg-info/
+
+# Secrets and local state: hub tokens, AWS keys, local caches of the lab brain
+.env
+*.token
+.cache/
+local/
+sim/out/

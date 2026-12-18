@@ -1,0 +1,41 @@
+{
+  "id": "demo:DEMO-C002@0001",
+  "kind": "claim",
+  "local_type": "demo:claim",
+  "visibility": "lab",
+  "codex_terms": [
+    "NCBITaxon:6239",
+    "demo:compound-x",
+    "demo:thrashing-rate"
+  ],
+  "labels": {
+    "NCBITaxon:6239": "Caenorhabditis elegans",
+    "demo:compound-x": "compound X (invented)",
+    "demo:thrashing-rate": "thrashing rate in liquid"
+  },
+  "body": {
+    "id": "DEMO-C002",
+    "claim": "Compound X slows the age-related decline in thrashing rate (invented example)",
+    "subject": "demo:compound-x",
+    "relation": "attenuates",
+    "object": "demo:thrashing-rate",
+    "qualifiers": {
+      "species": "NCBITaxon:6239"
+    },
+    "status": "tentative",
+    "evidence": [
+      {
+        "date": "2026-02-01",
+        "experiment": "DEMO-E02",
+        "direction": "up"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "synthetic example"
+  },
+  "brain": "demo",
+  "asserted_by": "demo",
+  "created": "2026-12-12T12:00:00+00:00",
+  "supersedes": null
+}

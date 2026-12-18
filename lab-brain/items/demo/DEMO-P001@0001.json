@@ -1,0 +1,25 @@
+{
+  "id": "demo:DEMO-P001@0001",
+  "kind": "protocol",
+  "local_type": "demo:protocol",
+  "visibility": "public",
+  "codex_terms": [
+    "demo:thrashing-assay"
+  ],
+  "labels": {
+    "demo:thrashing-assay": "thrashing assay"
+  },
+  "body": {
+    "id": "DEMO-P001",
+    "title": "Thrashing assay (invented example)",
+    "version": 1,
+    "summary": "Place one worm in a drop of buffer, wait 30 s, count body bends for 30 s."
+  },
+  "provenance": {
+    "source": "synthetic example"
+  },
+  "brain": "demo",
+  "asserted_by": "demo",
+  "created": "2026-12-12T12:00:00+00:00",
+  "supersedes": null
+}

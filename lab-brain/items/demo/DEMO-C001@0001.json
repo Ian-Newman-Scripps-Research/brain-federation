@@ -1,0 +1,42 @@
+{
+  "id": "demo:DEMO-C001@0001",
+  "kind": "claim",
+  "local_type": "demo:claim",
+  "visibility": "public",
+  "codex_terms": [
+    "NCBITaxon:6239",
+    "demo:thrashing-rate",
+    "demo:age"
+  ],
+  "labels": {
+    "NCBITaxon:6239": "Caenorhabditis elegans",
+    "demo:thrashing-rate": "thrashing rate in liquid",
+    "demo:age": "adult age (days)"
+  },
+  "body": {
+    "id": "DEMO-C001",
+    "claim": "Thrashing rate in liquid declines with adult age (invented example)",
+    "subject": "demo:thrashing-rate",
+    "relation": "decreases_with",
+    "object": "demo:age",
+    "qualifiers": {
+      "species": "NCBITaxon:6239",
+      "assay": "demo:thrashing-assay"
+    },
+    "status": "supported",
+    "evidence": [
+      {
+        "date": "2026-01-01",
+        "experiment": "DEMO-E01",
+        "direction": "down"
+      }
+    ]
+  },
+  "provenance": {
+    "source": "synthetic example"
+  },
+  "brain": "demo",
+  "asserted_by": "demo",
+  "created": "2026-12-12T12:00:00+00:00",
+  "supersedes": null
+}
